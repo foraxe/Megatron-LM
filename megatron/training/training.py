@@ -1603,7 +1603,35 @@ def setup_model_and_optimizer(
     # (required for --rl-offload-optimizer-during-inference).
     skip_optimizer = args.skip_train and (not args.perform_rl_step or args.no_load_optim)
     wrap_with_ddp = not skip_optimizer
+
+    if args.context_parallel_attention_backend == 'nvshmem':
+        from megatron.core.transformer.nvshmem_cp_attention import (
+            configure_nvshmem_cp_backend,
+            eager_initialize_nvshmem_cp_backend_if_enabled,
+            validate_nvshmem_cp_microbatch_contract,
+        )
+
+        configure_nvshmem_cp_backend()
+        validate_nvshmem_cp_microbatch_contract(get_num_microbatches())
+        if eager_initialize_nvshmem_cp_backend_if_enabled():
+            print_rank_0("Initialized experimental NVSHMEM CP backend before model construction")
+
     model = get_model(model_provider_func, model_type, wrap_with_ddp=wrap_with_ddp)
+
+    if args.context_parallel_attention_backend == 'nvshmem':
+        from megatron.core.transformer.nvshmem_cp_attention import (
+            eager_allocate_nvshmem_cp_workspaces_if_enabled,
+        )
+
+        workspace_count = eager_allocate_nvshmem_cp_workspaces_if_enabled(
+            model,
+            seq_length=args.seq_length,
+            micro_batch_size=args.micro_batch_size,
+        )
+        print_rank_0(
+            f"Collectively preallocated {workspace_count} experimental NVSHMEM CP workspaces"
+        )
+
     unwrapped_model = unwrap_model(model)
 
     one_logger and one_logger.log_metrics({"app_build_optimzer_start_time": one_logger_utils.get_timestamp_in_ms()})
