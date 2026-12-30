@@ -1,0 +1,69 @@
+megatron/training/training.py
+  s_44cac6e10b7de3::t_4a78af7c6e9ec9 76,184,2333-2342,2349-2363,2367-2368,2464-2466,2478-2479,2643-2651,2701,2711,2722,2754-2762
+tests/unit_tests/training/test_peft.py
+  s_44cac6e10b7de3::t_47ee3b3232a20a 20-23,38,220-286
+  s_44cac6e10b7de3::t_ac0a5f08729ccc 287-288
+tests/unit_tests/training/models/test_dist_utils.py
+  s_44cac6e10b7de3::t_47ee3b3232a20a 11,48,1240-1274
+tests/unit_tests/training/test_setup_model_and_optimizer_mimo.py
+  s_44cac6e10b7de3::t_47ee3b3232a20a 7-9,12-13,27-95
+  s_44cac6e10b7de3::t_6d2da752c71497 96-154
+README.md
+  s_44cac6e10b7de3::t_364fcdaa01da25 22,60,67,70,73,77-78,80-97,102-103
+megatron/core/muon_h_initialization.py
+  s_44cac6e10b7de3::t_9f37006df272b7 1-123
+megatron/core/optimizer/__init__.py
+  s_44cac6e10b7de3::t_90fa4fd933216d 69-71,922,1176,1178-1179,1181,1183-1184,1257-1260,1469-1472
+megatron/core/optimizer/distrib_optimizer.py
+  s_44cac6e10b7de3::t_351b4da81ffc5a 1046
+megatron/core/optimizer/emerging_optimizers.py
+  s_44cac6e10b7de3::t_891e5dc15ededd 20-24,34,39,42,202-203,754-922,1132-1139,1168-1187
+megatron/core/optimizer/layer_sharded_muon.py
+  s_44cac6e10b7de3::t_5511123299208a 36
+megatron/core/optimizer/layer_wise_optimizer.py
+  s_44cac6e10b7de3::t_3afaf5fa3595e6 30,39,52-53,253-256,768-769,777-781,788-793,1497-1500,1502,1511
+megatron/core/optimizer/optimizer_config.py
+  s_44cac6e10b7de3::t_5ddbb832f2b62f 184-205,483-491
+megatron/core/tensor_parallel/generalized_tensor_parallelism.py
+  s_44cac6e10b7de3::t_3fde09263785e9 490-492,498-513,515-517,519-520,524-525,690-694,2455-2460,2539-2547,2831-2832,2835-2842,2845-2856,2862-2883
+megatron/core/tensor_parallel/utils.py
+  s_44cac6e10b7de3::t_7e824153262dc4 3,9-10,15-17,27-109
+megatron/training/arguments.py
+  s_44cac6e10b7de3::t_2d8225f9754ae4 18,2807-2819,2903-2921
+megatron/training/models/base.py
+  s_44cac6e10b7de3::t_0d7c539ad0f4d6 15-16,255,273-274
+megatron/training/models/dist_utils.py
+  s_44cac6e10b7de3::t_ff5553b59c7d88 18,64,97,140,158,181-183,192-200,227-229,238-239
+megatron/training/models/gpt.py
+  s_44cac6e10b7de3::t_872c8f2c356849 41,420,439,462
+megatron/training/models/hybrid.py
+  s_44cac6e10b7de3::t_40c3eda5ad51fa 32,364,383,406
+megatron/training/peft/utils.py
+  s_44cac6e10b7de3::t_4eb5ef20ebcd66 11,89-97
+tests/unit_tests/determinism/kernels/test_optimizer_kernels.py
+  s_44cac6e10b7de3::t_cf3c9a90781c87 27-31,260-308
+tests/unit_tests/test_argument_utils.py
+  s_44cac6e10b7de3::t_4b1fac52fe6df2 204-226
+tests/unit_tests/test_emerging_optimizers.py
+  s_44cac6e10b7de3::t_0a2594fa329e52 5,15,26-27,30-31,37,40,42-43,45-47,72-103,640-1028,1248-1333,1505-1680,1844,1906-2062
+tests/unit_tests/test_lion_optimizer.py
+  s_44cac6e10b7de3::t_a6f275a4b0edd5 298-299,301
+tests/unit_tests/transformer/test_fsdp_dtensor_checkpoint.py
+  s_44cac6e10b7de3::t_9015e7efdb3748 19-25,80,567,570-572
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a3841b1e4772db3166aa5149a3fd90d33a4a3451",
+  "prompts": {},
+  "sessions": {
+    "s_44cac6e10b7de3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bbd1-caa7-7c82-8eb4-67f2141522f6",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "foraxe <73625538+foraxe@users.noreply.github.com>"
+    }
+  }
+}
